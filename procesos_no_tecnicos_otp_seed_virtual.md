@@ -1,10 +1,4 @@
-# Procesos (no técnicos) — OTP con “seed virtual” y HSM (Cloud)
-
-Este documento explica **cómo funciona el sistema** a nivel de **proceso**, sin entrar en detalles técnicos de APIs, clases o nombres internos.
-Incluye **diagramas de flujo** para cada proceso clave.
-
-> Nota: Los diagramas están en **Mermaid**. Si tu visor Markdown no renderiza Mermaid, puedes pegarlos en un visor compatible (GitHub/GitLab o un editor Mermaid).
-
+# Procesos (no técnicos) — OTP con HSM (Cloud)
 ---
 
 ## Glosario (en lenguaje de proceso)
@@ -279,3 +273,4 @@ flowchart TD
   - motivos de revocación.
 
 ---
+
